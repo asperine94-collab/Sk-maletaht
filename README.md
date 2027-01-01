@@ -1,50 +1,50 @@
-# SK Maletaht - Shahkklubi Veebisait
+# SK Maletaht — сайт шахматного клуба
 
-Tere tulemast SK Maletaht shahkklubi ametlikule veebisaidile!
+Добро пожаловать на официальный сайт шахматного клуба SK Maletaht!
 
-## 📋 Projekti Kirjeldus
+## 📋 Описание проекта
 
-SK Maletaht on Eesti üks vanemaid ja prestižeeritud shahtklusid. See projekt sisaldab modernatele veebisaidi, mille eesmärk on:
+SK Maletaht — один из старейших и самых престижных шахматных клубов Эстонии. Этот проект содержит современный веб-сайт, цель которого:
 
-- Tutvustada klubit ja selle ajalugu
-- Näidata tulevasi turniiride ja sündmusi
-- Kuulutada klubide parimaid liikmeid
-- Pakkuda kontaktinformatsiooni
+- Представить клуб и его историю
+- Показать предстоящие турниры и события
+- Рассказать о лучших участниках клуба
+- Предоставить контактную информацию
 
-## 🎨 Funktsioonid
+## 🎨 Возможности
 
-- **Avaleht** - Atraktiivne sissejuhatus klubiga
-- **Meist** - Info klubi kohta ja eripärad
-- **Turniirid** - Tulevased turniiriad ja registreerimine
-- **Liikmed** - Klubis osaleva parimad shahkijad
-- **Kontakt** - Kontaktivorm ja kontaktandmed
+- **Главная** — привлекательное знакомство с клубом
+- **О нас** — информация о клубе и его особенностях
+- **Турниры** — предстоящие турниры и регистрация
+- **Участники** — лучшие шахматисты клуба
+- **Контакты** — форма обратной связи и контактные данные
 
-## 🛠️ Tehnoloogiad
+## 🛠️ Технологии
 
 - HTML5
-- CSS3 (responsiivsed disainid)
-- JavaScript (interaktiivsus)
+- CSS3 (адаптивный дизайн)
+- JavaScript (интерактивность)
 
-## 📱 Responsive Design
+## 📱 Адаптивный дизайн
 
-Veebisait on optimeeritud kõigile seadmetele:
-- Desktop
-- Tablet
-- Mobiil
+Сайт оптимизирован для всех устройств:
+- Компьютер
+- Планшет
+- Телефон
 
-## 🚀 Kasutamine
+## 🚀 Как пользоваться
 
-1. Avage `index.html` brauseris
-2. Navigeerige erinevate osade vahel
-3. Registreeruge turniiridele
-4. Saatke sõnumid kontaktivormi kaudu
+1. Откройте `index.html` в браузере
+2. Переходите между разделами
+3. Регистрируйтесь на турниры
+4. Отправляйте сообщения через форму обратной связи
 
-## 📧 Kontakt
+## 📧 Контакты
 
-- **E-mail**: info@skmaletaht.ee
-- **Telefon**: +372 123 4567
-- **Aadress**: Vabaduse väljak 5, Tallinn
+- **Эл. почта**: info@skmaletaht.ee
+- **Телефон**: +372 123 4567
+- **Адрес**: площадь Вабадузе, 5, Таллин
 
-## ©️ Autoriõigus
+## ©️ Авторские права
 
-© 2026 SK Maletaht. Kõik õigused reserveeritud.
+© 2026 SK Maletaht. Все права защищены.

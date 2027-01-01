@@ -1,4 +1,4 @@
-// Smooth scrolling for navigation links
+// Плавная прокрутка по ссылкам навигации
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -12,26 +12,26 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Handle contact form submission
+// Отправка формы обратной связи
 document.querySelector('.contact-form').addEventListener('submit', function(e) {
     e.preventDefault();
-    alert('Täname teie sõnumi saatmise eest! Vastame teile varsti.');
+    alert('Спасибо за ваше сообщение! Мы скоро вам ответим.');
     this.reset();
 });
 
-// Handle event registration buttons
+// Кнопки регистрации на турниры
 document.querySelectorAll('.event-btn').forEach(button => {
     button.addEventListener('click', function() {
-        alert('Registreerimine avautub varsti. Palun võtke meiega e-mailiga ühendust: info@skmaletaht.ee');
+        alert('Регистрация скоро откроется. Пожалуйста, свяжитесь с нами по электронной почте: info@skmaletaht.ee');
     });
 });
 
-// Handle CTA button click
+// Кнопка «Присоединиться»
 document.querySelector('.cta-button').addEventListener('click', function() {
-    alert('Liitumise ankeet saadab teid e-mailiga. Kontakt: info@skmaletaht.ee');
+    alert('Анкета для вступления будет отправлена вам по электронной почте. Контакт: info@skmaletaht.ee');
 });
 
-// Add scroll animation for cards
+// Анимация появления карточек при прокрутке
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -100px 0px'
@@ -53,7 +53,7 @@ document.querySelectorAll('.event-card, .member-card, .feature').forEach(card =>
     observer.observe(card);
 });
 
-// Mobile menu toggle (if needed)
+// Переключение мобильного меню (при необходимости)
 function toggleMobileMenu() {
     const navLinks = document.querySelector('.nav-links');
     if (navLinks.style.display === 'flex') {
@@ -63,7 +63,7 @@ function toggleMobileMenu() {
     }
 }
 
-// Change header style on scroll
+// Стиль шапки при прокрутке
 window.addEventListener('scroll', function() {
     const header = document.querySelector('.header');
     if (window.scrollY > 50) {
@@ -73,4 +73,4 @@ window.addEventListener('scroll', function() {
     }
 });
 
-console.log('SK Maletaht website loaded successfully!');
+console.log('Сайт SK Maletaht успешно загружен!');
