@@ -1,4 +1,4 @@
-// To-Do List Application with Local Storage
+// Приложение списка задач с сохранением в localStorage
 
 class TodoApp {
     constructor() {
@@ -46,7 +46,7 @@ class TodoApp {
     addTodo() {
         const text = this.todoInput.value.trim();
         if (!text) {
-            alert('Please enter a task');
+            alert('Пожалуйста, введите задачу');
             return;
         }
 
@@ -91,22 +91,22 @@ class TodoApp {
 
     clearCompleted() {
         if (this.todos.some(t => t.completed)) {
-            if (confirm('Delete all completed tasks?')) {
+            if (confirm('Удалить все выполненные задачи?')) {
                 this.todos = this.todos.filter(todo => !todo.completed);
                 this.saveTodos();
                 this.render();
             }
         } else {
-            alert('No completed tasks to clear');
+            alert('Нет выполненных задач для очистки');
         }
     }
 
     deleteAllTodos() {
         if (this.todos.length === 0) {
-            alert('No tasks to delete');
+            alert('Нет задач для удаления');
             return;
         }
-        if (confirm('Delete all tasks? This cannot be undone.')) {
+        if (confirm('Удалить все задачи? Это действие нельзя отменить.')) {
             this.todos = [];
             this.saveTodos();
             this.render();
@@ -155,8 +155,8 @@ class TodoApp {
                     li.innerHTML = `
                         <input type="text" class="edit-input" value="${this.escapeHtml(todo.text)}" autofocus>
                         <div class="todo-actions">
-                            <button class="save-btn">Save</button>
-                            <button class="cancel-btn">Cancel</button>
+                            <button class="save-btn">Сохранить</button>
+                            <button class="cancel-btn">Отмена</button>
                         </div>
                     `;
                     
@@ -181,11 +181,11 @@ class TodoApp {
                 } else {
                     li.innerHTML = `
                         <input type="checkbox" class="checkbox" ${todo.completed ? 'checked' : ''}>
-                        <span class="priority ${todo.priority}">${todo.priority}</span>
+                        <span class="priority ${todo.priority}">${this.priorityLabel(todo.priority)}</span>
                         <span class="todo-text">${this.escapeHtml(todo.text)}</span>
                         <div class="todo-actions">
-                            <button class="edit-btn">Edit</button>
-                            <button class="delete-btn-item">Delete</button>
+                            <button class="edit-btn">Изменить</button>
+                            <button class="delete-btn-item">Удалить</button>
                         </div>
                     `;
                     
@@ -208,6 +208,19 @@ class TodoApp {
         this.updateStats();
     }
 
+    priorityLabel(priority) {
+        switch (priority) {
+            case 'high':
+                return 'высокий';
+            case 'medium':
+                return 'средний';
+            case 'low':
+                return 'низкий';
+            default:
+                return priority;
+        }
+    }
+
     escapeHtml(text) {
         const div = document.createElement('div');
         div.textContent = text;
@@ -224,14 +237,14 @@ class TodoApp {
             try {
                 this.todos = JSON.parse(saved);
             } catch (e) {
-                console.error('Error loading todos:', e);
+                console.error('Ошибка загрузки задач:', e);
                 this.todos = [];
             }
         }
     }
 }
 
-// Initialize app when DOM is ready
+// Запуск приложения после загрузки страницы
 document.addEventListener('DOMContentLoaded', () => {
     new TodoApp();
 });
